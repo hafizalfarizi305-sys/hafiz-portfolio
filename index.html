@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Hafiz Salman Alfarizi — Mahasiswa Sistem Telekomunikasi UPI dengan minat pada Networking, Telekomunikasi, dan Internet of Things (IoT)." />
+  <meta name="author" content="Hafiz Salman Alfarizi" />
+  <meta name="theme-color" content="#050b16" />
+  <title>Hafiz Salman Alfarizi — Networking &amp; IoT Engineering Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Faceted Dark Navy + Cyan Geometric Prism Canvas Background -->
+  <canvas id="prismCanvas" class="prism-canvas" aria-hidden="true"></canvas>
+  <div class="bg-vignette" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Header / Floating Navbar -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a href="#beranda" class="brand" aria-label="Kembali ke beranda">
+        <span class="brand-badge" aria-hidden="true">HS</span>
+        <span class="brand-name">HAFIZ SALMAN ALFARIZI</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link">About Me</a></li>
+        <li><a href="#perjalanan" class="nav-link">Perjalanan</a></li>
+        <li><a href="#proyek" class="nav-link">Proyek</a></li>
+        <li><a href="#publikasi" class="nav-link">Publikasi</a></li>
+        <li><a href="#sertifikasi" class="nav-link">Sertifikasi</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main container">
+    <!-- ==================== HERO ==================== -->
+    <section id="beranda" class="section hero-section reveal">
+      <div class="prism-card hero-card">
+        <span class="facet-edge facet-edge-tl" aria-hidden="true"></span>
+        <span class="facet-edge facet-edge-br" aria-hidden="true"></span>
+
+        <div class="hero-content">
+          <div class="hero-kicker">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Networking &amp; IoT Engineering</span>
+            <span class="kicker-sep">•</span>
+            <span>Universitas Pendidikan Indonesia</span>
+          </div>
+
+          <h1 class="hero-title">
+            Halo, saya <span class="text-cyan">Hafiz Salman Alfarizi</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Mahasiswa Program Studi Sistem Telekomunikasi dengan ketertarikan pada
+            <strong>Networking</strong>, <strong>Telekomunikasi</strong>, dan <strong>Internet of Things (IoT)</strong>.
+            Berpengalaman dalam perancangan jaringan, analisis lalu lintas dan performa jaringan,
+            serta pengembangan prototipe IoT berbasis mikrokontroler.
+          </p>
+
+          <div class="hero-actions-row">
+            <div class="hero-buttons">
+              <a href="#proyek" class="btn btn-primary">
+                <span>Lihat Proyek</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+
+              <a href="https://drive.google.com/drive/folders/1EA1t_VpfijLNJfgrOEhecA-o9aUkVZZ8?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan" title="Buka folder Google Drive berisi file pendukung proyek">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>Supporting Files Proyek</span>
+              </a>
+
+              <a href="#kontak" class="btn btn-ghost">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Kontak</span>
+              </a>
+            </div>
+
+            <div class="hero-socials" aria-label="Tautan sosial dan kontak cepat">
+              <a href="https://www.linkedin.com/in/hafiz-alfarizi-410487327" target="_blank" rel="noopener noreferrer" class="social-pill" title="LinkedIn" aria-label="Kunjungi LinkedIn Hafiz Salman Alfarizi">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+              </a>
+              <a href="https://wa.me/6285723526918" target="_blank" rel="noopener noreferrer" class="social-pill" title="WhatsApp (0857-2352-6918)" aria-label="Hubungi via WhatsApp">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </a>
+              <a href="mailto:hafizalfarizi305@gmail.com" class="social-pill" title="Email" aria-label="Kirim email ke hafizalfarizi305@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Metric Strip -->
+        <div class="hero-metrics" aria-label="Ringkasan pencapaian akademik">
+          <div class="metric-item">
+            <span class="metric-value">3,40<small>/4,00</small></span>
+            <span class="metric-label">IPK Saat Ini</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">86 <small>SKS</small></span>
+            <span class="metric-label">Telah Ditempuh</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">4</span>
+            <span class="metric-label">Proyek Teknis</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">1 <small>SINTA 3</small></span>
+            <span class="metric-label">Publikasi Jurnal</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">5</span>
+            <span class="metric-label">Sertifikasi &amp; Pelatihan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & SKILLS ==================== -->
+    <section id="tentang" class="section reveal">
+      <div class="prism-card about-card">
+        <span class="facet-edge facet-edge-tl" aria-hidden="true"></span>
+
+        <div class="about-grid">
+          <div class="profile-frame-wrap">
+            <div class="profile-frame">
+              <img
+                src="assets/profile/WhatsApp%20Image%202026-12-28%20at%2015.51.42.jpeg"
+                alt="Foto profil Hafiz Salman Alfarizi mengenakan jas almamater Universitas Pendidikan Indonesia"
+                class="profile-photo"
+              />
+              <span class="photo-corner pc-tl" aria-hidden="true"></span>
+              <span class="photo-corner pc-br" aria-hidden="true"></span>
+            </div>
+            <div class="profile-caption">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Sumedang, Jawa Barat, Indonesia</span>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <div class="section-label">Profil</div>
+            <h2 class="section-title">About Me</h2>
+            <p>
+              Saya adalah mahasiswa Program Studi <strong>Sistem Telekomunikasi</strong> di
+              <strong>Universitas Pendidikan Indonesia (UPI)</strong> dengan ketertarikan kuat pada
+              bidang <strong>Networking</strong>, <strong>Telekomunikasi</strong>, dan
+              <strong>Internet of Things (IoT)</strong>.
+            </p>
+            <p>
+              Saya memiliki pengalaman proyek akademik dalam perancangan jaringan kantor skala kecil,
+              pemantauan dan analisis lalu lintas paket, evaluasi performa jaringan virtual, serta
+              pengembangan prototipe IoT terintegrasi dashboard. Terbiasa menggunakan
+              <code>Cisco Packet Tracer</code>, <code>Wireshark</code>, <code>Mininet</code>,
+              <code>Ubuntu Linux</code>, <code>ESP8266</code>, <code>MQTT</code>, dan
+              <code>Node-RED</code>.
+            </p>
+            <p>
+              Saat ini saya tertarik mengembangkan kemampuan teknis lebih lanjut melalui
+              <strong>program magang</strong> dan pengalaman profesional di bidang jaringan komputer,
+              infrastruktur telekomunikasi, maupun rekayasa sistem IoT.
+            </p>
+
+            <div class="about-meta-chips">
+              <span class="meta-chip">
+                <span class="chip-key">UPI</span>
+                <span class="chip-val">— Sistem Telekomunikasi</span>
+              </span>
+              <span class="meta-chip">
+                <span class="chip-key">Akademik</span>
+                <span class="chip-val">— 86 SKS ditempuh</span>
+              </span>
+              <span class="meta-chip">
+                <span class="chip-key">IPK</span>
+                <span class="chip-val">— 3,40 / 4,00</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Skills inside About Card -->
+        <div class="skills-divider"></div>
+        <div class="skills-header">
+          <div>
+            <div class="section-label">Kompetensi</div>
+            <h3 class="subsection-title">Keterampilan Teknis</h3>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </span>
+              <h4>Networking</h4>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Cisco Packet Tracer</span>
+              <span class="tag">VLAN</span>
+              <span class="tag">Inter-VLAN Routing</span>
+              <span class="tag">DHCP</span>
+              <span class="tag">ACL</span>
+              <span class="tag">Wireshark</span>
+              <span class="tag">Mininet</span>
+              <span class="tag">Open vSwitch</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                  <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                </svg>
+              </span>
+              <h4>Telekomunikasi</h4>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Dasar Jaringan Telekomunikasi</span>
+              <span class="tag">Analisis Throughput</span>
+              <span class="tag">Analisis Latency</span>
+              <span class="tag">Analisis Packet Loss</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                  <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                  <path d="M15 2v2"></path><path d="M15 20v2"></path>
+                  <path d="M2 15h2"></path><path d="M2 9h2"></path>
+                  <path d="M20 15h2"></path><path d="M20 9h2"></path>
+                  <path d="M9 2v2"></path><path d="M9 20v2"></path>
+                </svg>
+              </span>
+              <h4>IoT</h4>
+            </div>
+            <div class="tag-list">
+              <span class="tag">ESP8266</span>
+              <span class="tag">MQTT</span>
+              <span class="tag">HiveMQ</span>
+              <span class="tag">Node-RED</span>
+              <span class="tag">Sensor</span>
+              <span class="tag">Integrasi Perangkat</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </span>
+              <h4>Sistem &amp; Pemrograman</h4>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Ubuntu Linux</span>
+              <span class="tag">Windows</span>
+              <span class="tag">VirtualBox</span>
+              <span class="tag">Python</span>
+              <span class="tag">Arduino IDE</span>
+              <span class="tag">iperf3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== JOURNEY (EDUCATION & ORG) ==================== -->
+    <section id="perjalanan" class="section reveal">
+      <div class="prism-card journey-card">
+        <span class="facet-edge facet-edge-tr" aria-hidden="true"></span>
+
+        <div class="section-head">
+          <div class="section-label">Riwayat</div>
+          <h2 class="section-title">Pendidikan &amp; Pengalaman Organisasi</h2>
+        </div>
+
+        <div class="timeline-list">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2024 — Sekarang</span>
+              <h3 class="timeline-role text-cyan">Program Studi Sistem Telekomunikasi</h3>
+              <p class="timeline-org">Universitas Pendidikan Indonesia (UPI)</p>
+              <span class="timeline-badge">86 SKS ditempuh • IPK 3,40/4,00</span>
+            </div>
+            <div class="timeline-body">
+              <p>
+                Menempuh pendidikan sarjana dengan fokus pada rekayasa jaringan komputer,
+                infrastruktur komunikasi, komputasi awan, serta sistem tertanam berbasis Internet of Things.
+              </p>
+              <div class="course-block">
+                <span class="course-heading">Mata Kuliah Relevan:</span>
+                <div class="tag-list tag-list-compact">
+                  <span class="tag tag-subtle">Jaringan Telekomunikasi</span>
+                  <span class="tag tag-subtle">Pemrograman Jaringan dan SDN</span>
+                  <span class="tag tag-subtle">Keamanan Jaringan</span>
+                  <span class="tag tag-subtle">Jaringan Akses Serat Optik</span>
+                  <span class="tag tag-subtle">Virtualisasi dan Cloud</span>
+                  <span class="tag tag-subtle">Internet of Things</span>
+                  <span class="tag tag-subtle">Sinyal dan Sistem Komunikasi</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-period">2025</span>
+              <h3 class="timeline-role text-cyan">Staf Divisi Logistik &amp; PIC Dekorasi</h3>
+              <p class="timeline-org">Panitia METASISKO UPI 2025</p>
+              <span class="timeline-badge">Pengalaman Organisasi</span>
+            </div>
+            <div class="timeline-body">
+              <ul class="bullet-list">
+                <li>Mendukung persiapan dan pelaksanaan kegiatan orientasi mahasiswa baru Program Studi Sistem Telekomunikasi UPI.</li>
+                <li>Mengkoordinasikan kebutuhan perlengkapan teknis dan nonteknis serta penanggung jawab (PIC) dekorasi acara.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="proyek" class="section reveal">
+      <div class="section-head section-head-split">
+        <div>
+          <div class="section-label">Portofolio Teknis</div>
+          <h2 class="section-title">Proyek Pilihan</h2>
+          <p class="section-desc">
+            Ringkasan berdasarkan CV dan dokumen teknis PDF lengkap. Klik <strong>Detail Teknis</strong> untuk melihat arsitektur, tabel pengujian, dan temuan utama setiap proyek.
+          </p>
+        </div>
+
+        <div class="filter-group" role="tablist" aria-label="Filter kategori proyek">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Semua <span>(4)</span></button>
+          <button type="button" class="filter-btn" data-filter="networking" role="tab" aria-selected="false">Networking <span>(3)</span></button>
+          <button type="button" class="filter-btn" data-filter="iot" role="tab" aria-selected="false">IoT <span>(1)</span></button>
+        </div>
+      </div>
+
+      <div class="supporting-strip prism-card">
+        <div class="supporting-strip-info">
+          <span class="supporting-strip-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </span>
+          <div>
+            <h3>Supporting Files Proyek (Google Drive)</h3>
+            <p>Kumpulan file pendukung untuk keempat proyek teknis di bawah — mencakup file simulasi/konfigurasi, capture <code>.pcapng</code>, kode program, screenshot hasil pengujian, serta laporan tambahan.</p>
+          </div>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1EA1t_VpfijLNJfgrOEhecA-o9aUkVZZ8?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-sm">
+          <span>Buka Folder Proyek</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 01 -->
+        <article class="prism-card project-card" data-category="networking">
+          <div class="project-visual">
+            <span class="project-num">PROJECT 01</span>
+            <span class="project-cat">Networking</span>
+            <svg class="project-svg" viewBox="0 0 360 175" role="img" aria-label="Diagram topologi Small Office Network Design dengan Cisco 2911, Cisco 2960, VLAN 10, 20, dan 30">
+              <defs>
+                <linearGradient id="p1Grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.06"/>
+                </linearGradient>
+              </defs>
+              <!-- Geometric prism accents -->
+              <polygon points="0,0 130,0 60,95" fill="url(#p1Grad)" opacity="0.5"/>
+              <polygon points="360,175 230,175 315,75" fill="url(#p1Grad)" opacity="0.4"/>
+              <!-- Trunk line -->
+              <line x1="180" y1="48" x2="180" y2="92" stroke="#22d3ee" stroke-width="2.2" stroke-dasharray="5 3"/>
+              <rect x="190" y="61" width="96" height="17" rx="4" fill="#07152b" stroke="rgba(34,211,238,0.4)"/>
+              <text x="238" y="73" text-anchor="middle" fill="#67e8f9" font-size="8.5" font-family="JetBrains Mono, monospace">802.1Q TRUNK</text>
+              <!-- Branch lines -->
+              <line x1="180" y1="112" x2="70" y2="142" stroke="#38bdf8" stroke-width="1.6" opacity="0.8"/>
+              <line x1="180" y1="112" x2="180" y2="142" stroke="#38bdf8" stroke-width="1.6" opacity="0.8"/>
+              <line x1="180" y1="112" x2="290" y2="142" stroke="#f87171" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.85"/>
+              <!-- Router -->
+              <rect x="118" y="18" width="124" height="32" rx="7" fill="#0a1c36" stroke="#22d3ee" stroke-width="1.6"/>
+              <text x="180" y="32" text-anchor="middle" fill="#f1f5f9" font-size="10" font-weight="600" font-family="Space Grotesk, sans-serif">R1-OFFICE (2911)</text>
+              <text x="180" y="44" text-anchor="middle" fill="#67e8f9" font-size="7.5" font-family="JetBrains Mono, monospace">ROAS • DHCP • ACL</text>
+              <!-- Switch -->
+              <rect x="118" y="88" width="124" height="28" rx="6" fill="#0a1c36" stroke="#38bdf8" stroke-width="1.4"/>
+              <text x="180" y="106" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="600" font-family="Space Grotesk, sans-serif">SW1-OFFICE (2960)</text>
+              <!-- VLAN nodes -->
+              <rect x="20" y="135" width="100" height="30" rx="6" fill="#08182e" stroke="rgba(34,211,238,0.6)"/>
+              <text x="70" y="149" text-anchor="middle" fill="#67e8f9" font-size="8.5" font-weight="600" font-family="JetBrains Mono, monospace">VLAN 10 — IT</text>
+              <text x="70" y="160" text-anchor="middle" fill="#94a3b8" font-size="7.2" font-family="JetBrains Mono, monospace">192.168.10.0/24</text>
+
+              <rect x="130" y="135" width="100" height="30" rx="6" fill="#08182e" stroke="rgba(56,189,248,0.6)"/>
+              <text x="180" y="149" text-anchor="middle" fill="#bae6fd" font-size="8.5" font-weight="600" font-family="JetBrains Mono, monospace">VLAN 20 — STAFF</text>
+              <text x="180" y="160" text-anchor="middle" fill="#94a3b8" font-size="7.2" font-family="JetBrains Mono, monospace">192.168.20.0/24</text>
+
+              <rect x="240" y="135" width="100" height="30" rx="6" fill="#171424" stroke="rgba(248,113,113,0.65)"/>
+              <text x="290" y="149" text-anchor="middle" fill="#fca5a5" font-size="8.5" font-weight="600" font-family="JetBrains Mono, monospace">VLAN 30 — GUEST</text>
+              <text x="290" y="160" text-anchor="middle" fill="#94a3b8" font-size="7.2" font-family="JetBrains Mono, monospace">ACL Deny Server</text>
+            </svg>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Small Office Network Design &amp; Implementation</h3>
+            <p class="project-desc">
+              Merancang jaringan kantor skala kecil dengan segmentasi VLAN IT, Staff, dan Guest; mengimplementasikan Inter-VLAN Routing (Router-on-a-Stick), DHCP, IEEE 802.1Q Trunking, serta Extended ACL untuk membatasi akses Guest ke server internal.
+            </p>
+            <div class="project-highlights">
+              <span><strong>3</strong> VLAN Aktif</span>
+              <span><strong>0%</strong> Packet Loss</span>
+              <span><strong>10</strong> Slide PDF</span>
+            </div>
+            <div class="tag-list tag-list-compact">
+              <span class="tag">Cisco Packet Tracer</span>
+              <span class="tag">VLAN</span>
+              <span class="tag">IEEE 802.1Q</span>
+              <span class="tag">DHCP</span>
+              <span class="tag">Extended ACL</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project="p1">Detail Teknis</button>
+              <a href="assets/projects/Project%2001%20-%20Small%20Office%20Network%20Design%20%26%20Implementation.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02 -->
+        <article class="prism-card project-card" data-category="networking">
+          <div class="project-visual">
+            <span class="project-num">PROJECT 02</span>
+            <span class="project-cat">Networking</span>
+            <svg class="project-svg" viewBox="0 0 360 175" role="img" aria-label="Ilustrasi analisis paket Wireshark TCP Three-Way Handshake, HTTP, dan UDP">
+              <defs>
+                <linearGradient id="p2Grad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.06"/>
+                </linearGradient>
+              </defs>
+              <polygon points="360,0 245,0 320,105" fill="url(#p2Grad)" opacity="0.6"/>
+              <!-- Host bars -->
+              <rect x="20" y="18" width="96" height="24" rx="5" fill="#0a1c36" stroke="#22d3ee" stroke-width="1.3"/>
+              <text x="68" y="34" text-anchor="middle" fill="#f1f5f9" font-size="8.2" font-family="JetBrains Mono, monospace">WIN .56.1</text>
+              <line x1="68" y1="42" x2="68" y2="152" stroke="rgba(34,211,238,0.35)" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+              <rect x="244" y="18" width="96" height="24" rx="5" fill="#0a1c36" stroke="#38bdf8" stroke-width="1.3"/>
+              <text x="292" y="34" text-anchor="middle" fill="#f1f5f9" font-size="8.2" font-family="JetBrains Mono, monospace">UBUNTU .103</text>
+              <line x1="292" y1="42" x2="292" y2="152" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+              <!-- Arrows -->
+              <line x1="68" y1="62" x2="286" y2="62" stroke="#22d3ee" stroke-width="1.8"/>
+              <polygon points="292,62 284,58 284,66" fill="#22d3ee"/>
+              <text x="180" y="57" text-anchor="middle" fill="#67e8f9" font-size="8" font-family="JetBrains Mono, monospace">1. TCP SYN (Seq=0)</text>
+
+              <line x1="292" y1="86" x2="74" y2="86" stroke="#38bdf8" stroke-width="1.8"/>
+              <polygon points="68,86 76,82 76,90" fill="#38bdf8"/>
+              <text x="180" y="81" text-anchor="middle" fill="#bae6fd" font-size="8" font-family="JetBrains Mono, monospace">2. SYN-ACK (Ack=1)</text>
+
+              <line x1="68" y1="110" x2="286" y2="110" stroke="#22d3ee" stroke-width="1.8"/>
+              <polygon points="292,110 284,106 284,114" fill="#22d3ee"/>
+              <text x="180" y="105" text-anchor="middle" fill="#67e8f9" font-size="8" font-family="JetBrains Mono, monospace">3. ACK → HTTP GET /</text>
+
+              <line x1="292" y1="134" x2="74" y2="134" stroke="#34d399" stroke-width="1.8"/>
+              <polygon points="68,134 76,130 76,138" fill="#34d399"/>
+              <text x="180" y="129" text-anchor="middle" fill="#a7f3d0" font-size="8" font-family="JetBrains Mono, monospace">HTTP 200 OK (4.35 ms)</text>
+
+              <rect x="88" y="146" width="184" height="19" rx="4" fill="#07152b" stroke="rgba(34,211,238,0.28)"/>
+              <text x="180" y="159" text-anchor="middle" fill="#94a3b8" font-size="7.6" font-family="JetBrains Mono, monospace">ICMP 0.573ms • UDP:9999 • 26 Frames</text>
+            </svg>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Network Traffic Monitoring &amp; Analysis</h3>
+            <p class="project-desc">
+              Melakukan packet capture dan inspeksi header ICMP, TCP, HTTP, serta UDP pada lab virtual Windows–Ubuntu; mengidentifikasi TCP Three-Way Handshake serta menganalisis Protocol Hierarchy, IPv4 Conversations, dan I/O Graph.
+            </p>
+            <div class="project-highlights">
+              <span><strong>26</strong> Frame Hierarchy</span>
+              <span><strong>0.573 ms</strong> ICMP RTT</span>
+              <span><strong>12</strong> Slide PDF</span>
+            </div>
+            <div class="tag-list tag-list-compact">
+              <span class="tag">Wireshark</span>
+              <span class="tag">Ubuntu Linux</span>
+              <span class="tag">VirtualBox</span>
+              <span class="tag">Python 3.12</span>
+              <span class="tag">TCP/IP</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project="p2">Detail Teknis</button>
+              <a href="assets/projects/Project%2002%20%E2%80%94%20Network%20Traffic%20Monitoring%20%26%20Analysis.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 03 -->
+        <article class="prism-card project-card" data-category="networking">
+          <div class="project-visual">
+            <span class="project-num">PROJECT 03</span>
+            <span class="project-cat">Networking</span>
+            <svg class="project-svg" viewBox="0 0 360 175" role="img" aria-label="Topologi Mininet h1 s1 h2 dan grafik perbandingan skenario throughput dan latency">
+              <defs>
+                <linearGradient id="p3Grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.25"/>
+                  <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.04"/>
+                </linearGradient>
+              </defs>
+              <polygon points="0,175 110,175 40,85" fill="url(#p3Grad)" opacity="0.55"/>
+              <!-- Topology strip -->
+              <line x1="92" y1="36" x2="152" y2="36" stroke="#22d3ee" stroke-width="2"/>
+              <line x1="208" y1="36" x2="268" y2="36" stroke="#22d3ee" stroke-width="2"/>
+              <rect x="36" y="21" width="58" height="30" rx="6" fill="#0a1c36" stroke="#22d3ee" stroke-width="1.3"/>
+              <text x="65" y="40" text-anchor="middle" fill="#f1f5f9" font-size="9" font-family="JetBrains Mono, monospace">h1</text>
+              <rect x="148" y="21" width="64" height="30" rx="6" fill="#0a1c36" stroke="#38bdf8" stroke-width="1.3"/>
+              <text x="180" y="40" text-anchor="middle" fill="#67e8f9" font-size="8.5" font-family="JetBrains Mono, monospace">s1 OVS</text>
+              <rect x="266" y="21" width="58" height="30" rx="6" fill="#0a1c36" stroke="#22d3ee" stroke-width="1.3"/>
+              <text x="295" y="40" text-anchor="middle" fill="#f1f5f9" font-size="9" font-family="JetBrains Mono, monospace">h2</text>
+
+              <!-- Scenario Metric Bars -->
+              <text x="28" y="80" fill="#cbd5e1" font-size="8.2" font-family="JetBrains Mono, monospace">Baseline (Default)</text>
+              <rect x="142" y="71" width="148" height="11" rx="3" fill="#0f2544"/>
+              <rect x="142" y="71" width="142" height="11" rx="3" fill="#22d3ee"/>
+              <text x="296" y="80" fill="#67e8f9" font-size="7.8" font-family="JetBrains Mono, monospace">20.0 Gbps</text>
+
+              <text x="28" y="109" fill="#cbd5e1" font-size="8.2" font-family="JetBrains Mono, monospace">Limited BW (5 Mbps)</text>
+              <rect x="142" y="100" width="148" height="11" rx="3" fill="#0f2544"/>
+              <rect x="142" y="100" width="38" height="11" rx="3" fill="#38bdf8"/>
+              <text x="296" y="109" fill="#bae6fd" font-size="7.8" font-family="JetBrains Mono, monospace">4.69 Mbps</text>
+
+              <text x="28" y="138" fill="#cbd5e1" font-size="8.2" font-family="JetBrains Mono, monospace">High Delay (+50 ms)</text>
+              <rect x="142" y="129" width="148" height="11" rx="3" fill="#0f2544"/>
+              <rect x="142" y="129" width="104" height="11" rx="3" fill="#06b6d4"/>
+              <text x="296" y="138" fill="#67e8f9" font-size="7.8" font-family="JetBrains Mono, monospace">41.0 Mbps</text>
+
+              <text x="180" y="162" text-anchor="middle" fill="#94a3b8" font-size="7.5" font-family="JetBrains Mono, monospace">RTT Delay: 0.137 ms → 0.219 ms → 202.188 ms (0% ICMP Loss)</text>
+            </svg>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Network Performance Evaluation</h3>
+            <p class="project-desc">
+              Membangun jaringan virtual dengan Mininet dan Open vSwitch untuk mengevaluasi pengaruh pembatasan bandwidth dan penambahan delay terhadap throughput, latency (RTT), packet loss, serta TCP retransmissions.
+            </p>
+            <div class="project-highlights">
+              <span><strong>3</strong> Skenario Uji</span>
+              <span><strong>202 ms</strong> Peak RTT</span>
+              <span><strong>10</strong> Slide PDF</span>
+            </div>
+            <div class="tag-list tag-list-compact">
+              <span class="tag">Mininet 2.3</span>
+              <span class="tag">Open vSwitch</span>
+              <span class="tag">iperf3</span>
+              <span class="tag">Ubuntu Linux</span>
+              <span class="tag">TCP Retr</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project="p3">Detail Teknis</button>
+              <a href="assets/projects/Project%2003%20%E2%80%94%20Network%20Performance%20Evaluation.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 04 -->
+        <article class="prism-card project-card" data-category="iot">
+          <div class="project-visual">
+            <span class="project-num">PROJECT 04</span>
+            <span class="project-cat project-cat-iot">IoT</span>
+            <svg class="project-svg" viewBox="0 0 360 175" role="img" aria-label="Arsitektur IoT Jemuran Otomatis ESP8266, Sensor MH-RD, Servo MG996R, MQTT HiveMQ, dan Node-RED">
+              <defs>
+                <linearGradient id="p4Grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.04"/>
+                </linearGradient>
+              </defs>
+              <polygon points="180,0 360,0 300,115" fill="url(#p4Grad)" opacity="0.45"/>
+              <!-- Connections -->
+              <line x1="92" y1="48" x2="136" y2="75" stroke="#22d3ee" stroke-width="1.7"/>
+              <line x1="92" y1="126" x2="136" y2="99" stroke="#38bdf8" stroke-width="1.7"/>
+              <line x1="214" y1="87" x2="254" y2="56" stroke="#22d3ee" stroke-width="1.7" stroke-dasharray="4 3"/>
+              <line x1="296" y1="74" x2="296" y2="108" stroke="#34d399" stroke-width="1.7"/>
+
+              <!-- Sensor -->
+              <rect x="16" y="28" width="84" height="38" rx="6" fill="#08182e" stroke="rgba(34,211,238,0.65)"/>
+              <text x="58" y="45" text-anchor="middle" fill="#67e8f9" font-size="8.2" font-weight="600" font-family="JetBrains Mono, monospace">MH-RD</text>
+              <text x="58" y="57" text-anchor="middle" fill="#94a3b8" font-size="7.1" font-family="JetBrains Mono, monospace">Rain Sensor D1</text>
+
+              <!-- Servo -->
+              <rect x="16" y="108" width="84" height="38" rx="6" fill="#08182e" stroke="rgba(56,189,248,0.65)"/>
+              <text x="58" y="125" text-anchor="middle" fill="#bae6fd" font-size="8.2" font-weight="600" font-family="JetBrains Mono, monospace">MG996R 360°</text>
+              <text x="58" y="137" text-anchor="middle" fill="#94a3b8" font-size="7.1" font-family="JetBrains Mono, monospace">Servo PWM D2</text>
+
+              <!-- MCU -->
+              <rect x="132" y="64" width="86" height="46" rx="7" fill="#0b203f" stroke="#22d3ee" stroke-width="1.8"/>
+              <text x="175" y="85" text-anchor="middle" fill="#f1f5f9" font-size="9.5" font-weight="700" font-family="Space Grotesk, sans-serif">ESP8266</text>
+              <text x="175" y="98" text-anchor="middle" fill="#67e8f9" font-size="7.2" font-family="JetBrains Mono, monospace">NodeMCU • Wi-Fi</text>
+
+              <!-- HiveMQ -->
+              <rect x="248" y="34" width="96" height="40" rx="6" fill="#08182e" stroke="#22d3ee" stroke-width="1.3"/>
+              <text x="296" y="52" text-anchor="middle" fill="#67e8f9" font-size="8.4" font-weight="600" font-family="JetBrains Mono, monospace">HiveMQ MQTT</text>
+              <text x="296" y="64" text-anchor="middle" fill="#94a3b8" font-size="7" font-family="JetBrains Mono, monospace">Port 1883 • 5 Topics</text>
+
+              <!-- Node-RED -->
+              <rect x="248" y="106" width="96" height="40" rx="6" fill="#08182e" stroke="#34d399" stroke-width="1.3"/>
+              <text x="296" y="124" text-anchor="middle" fill="#a7f3d0" font-size="8.4" font-weight="600" font-family="JetBrains Mono, monospace">Node-RED UI</text>
+              <text x="296" y="136" text-anchor="middle" fill="#94a3b8" font-size="7" font-family="JetBrains Mono, monospace">+ Telegram Bot</text>
+            </svg>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Automatic IoT Clothesline System Using ESP8266</h3>
+            <p class="project-desc">
+              Mengembangkan prototipe jemuran otomatis berbasis ESP8266 dan sensor hujan MH-RD dengan aktuator servo MG996R 360°, komunikasi dua arah MQTT melalui HiveMQ, dashboard monitoring &amp; kontrol Node-RED, serta notifikasi Telegram.
+            </p>
+            <div class="project-highlights">
+              <span><strong>5</strong> Topik MQTT</span>
+              <span><strong>AUTO/MAN</strong> Mode</span>
+              <span><strong>10</strong> Slide PDF</span>
+            </div>
+            <div class="tag-list tag-list-compact">
+              <span class="tag">ESP8266</span>
+              <span class="tag">MQTT</span>
+              <span class="tag">HiveMQ</span>
+              <span class="tag">Node-RED</span>
+              <span class="tag">Arduino IDE</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary open-project-modal" data-project="p4">Detail Teknis</button>
+              <a href="assets/projects/Project%2004%20-%20Automatic%20IoT%20Clothesline%20System%20Using%20ESP8266.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== PUBLICATION ==================== -->
+    <section id="publikasi" class="section reveal">
+      <div class="prism-card publication-card">
+        <span class="facet-edge facet-edge-tl" aria-hidden="true"></span>
+        <span class="facet-edge facet-edge-br" aria-hidden="true"></span>
+
+        <div class="section-head">
+          <div class="section-label">Karya Ilmiah</div>
+          <h2 class="section-title">Publikasi Ilmiah</h2>
+        </div>
+
+        <article class="pub-layout">
+          <div class="pub-badge-col">
+            <div class="pub-journal-mark">
+              <span class="pub-sinta">SINTA 3</span>
+              <span class="pub-year">2026</span>
+            </div>
+            <div class="pub-meta-small">
+              <div><strong>Jurnal:</strong> SUDO Jurnal Teknik Informatika</div>
+              <div><strong>Edisi:</strong> Vol. 5, No. 4 (Desember 2026)</div>
+              <div><strong>Halaman:</strong> 517–531</div>
+              <div><strong>ISSN:</strong> 2829-7342 (Online)</div>
+            </div>
+          </div>
+
+          <div class="pub-content-col">
+            <h3 class="pub-title">
+              Evaluasi Pengaruh Variasi Packet Loss terhadap Performa Transmission Control Protocol Reno dan CUBIC Menggunakan Mininet
+            </h3>
+            <p class="pub-authors">
+              <strong>Alfarizi, H. S.</strong>, Ichsan, I. N., &amp; Suranegara, G. M. (2026)
+            </p>
+            <div class="pub-citation">
+              <code>DOI: https://doi.org/10.56211/sudo.v5i4.2113</code>
+            </div>
+
+            <div class="pub-doc-note">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <path d="m9 15 2 2 4-4"></path>
+              </svg>
+              <span>
+                Dokumen pendukung publikasi: <strong>Letter of Acceptance (LoA)</strong>
+                No. <code>2113/LoA/sudo/XI/2026</code> (diterbitkan 15 November 2026) — bukan sertifikat pelatihan.
+              </span>
+            </div>
+
+            <div class="pub-actions">
+              <a href="https://doi.org/10.56211/sudo.v5i4.2113" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Buka DOI Jurnal</span>
+              </a>
+              <button
+                type="button"
+                class="btn btn-outline-cyan btn-sm open-doc-modal"
+                data-doc-title="Letter of Acceptance (LoA) — SUDO Jurnal Teknik Informatika"
+                data-doc-sub="No. 2113/LoA/sudo/XI/2026 • Dokumen Pendukung Publikasi (15 November 2026)"
+                data-doc-src="assets/publication/Evaluasi+Pengaruh+Variasi+Packet+Loss+terhadap+Performa+Transmission+Control+Protocol+Reno+dan+CUBIC+Menggunakan+Mininet.pdf"
+                data-doc-type="pdf"
+              >
+                <span>Pratinjau LoA</span>
+              </button>
+              <a href="assets/publication/Evaluasi+Pengaruh+Variasi+Packet+Loss+terhadap+Performa+Transmission+Control+Protocol+Reno+dan+CUBIC+Menggunakan+Mininet.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                <span>Buka PDF LoA</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS ==================== -->
+    <section id="sertifikasi" class="section reveal">
+      <div class="section-head">
+        <div class="section-label">Kredensial</div>
+        <h2 class="section-title">Sertifikasi &amp; Pelatihan</h2>
+        <p class="section-desc">
+          Daftar sertifikasi dan pelatihan ditampilkan sesuai yang tercantum pada CV.
+        </p>
+      </div>
+
+      <div class="cert-grid">
+        <!-- Cert 1: GCCF -->
+        <article class="prism-card cert-card cert-card-wide">
+          <div class="cert-top">
+            <span class="cert-badge">Cloud Computing</span>
+            <span class="cert-date">29 Nov 2025</span>
+          </div>
+          <h3 class="cert-title">Google Cloud Computing Foundations Certificate</h3>
+          <p class="cert-issuer">Google Cloud (via Credly)</p>
+          <p class="cert-desc">
+            Menyelesaikan <strong>4 course</strong>: Cloud Computing Fundamentals; Infrastructure in Google Cloud; Networking &amp; Security in Google Cloud; Data, ML, and AI in Google Cloud.
+          </p>
+          <p class="cert-desc">
+            Serta <strong>4 skill badge</strong>: Implement Load Balancing on Compute Engine; Set Up an App Dev Environment on Google Cloud; Build a Secure Google Cloud Network; Prepare Data for ML APIs on Google Cloud.
+          </p>
+          <div class="cert-actions">
+            <button
+              type="button"
+              class="btn btn-sm btn-outline-cyan open-doc-modal"
+              data-doc-title="Google Cloud Computing Foundations Certificate"
+              data-doc-sub="Google Cloud • Diterbitkan 29 November 2025"
+              data-doc-src="assets/certificates/GCCF.pdf"
+              data-doc-type="pdf"
+            >Pratinjau</button>
+            <a href="assets/certificates/GCCF.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+          </div>
+        </article>
+
+        <!-- Cert 2: Gemini Certified Student -->
+        <article class="prism-card cert-card">
+          <div class="cert-top">
+            <span class="cert-badge">Google AI</span>
+            <span class="cert-date">09 Okt 2026</span>
+          </div>
+          <h3 class="cert-title">Gemini Certified Student</h3>
+          <p class="cert-issuer">Google for Education (University)</p>
+          <p class="cert-desc">
+            Berlaku hingga <strong>09 Oktober 2029</strong>. Menunjukkan pengetahuan, keterampilan, dan kompetensi dasar dalam pemanfaatan Google AI.
+          </p>
+          <div class="cert-actions">
+            <button
+              type="button"
+              class="btn btn-sm btn-outline-cyan open-doc-modal"
+              data-doc-title="Gemini Certified Student — Google for Education"
+              data-doc-sub="Diterbitkan 09/10/2026 • Berlaku s.d. 09/10/2029"
+              data-doc-src="assets/certificates/master.encrypted.pdf"
+              data-doc-type="pdf"
+            >Pratinjau</button>
+            <a href="assets/certificates/master.encrypted.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+          </div>
+        </article>
+
+        <!-- Cert 3: Introduction to Information Security -->
+        <article class="prism-card cert-card">
+          <div class="cert-top">
+            <span class="cert-badge">Cybersecurity</span>
+            <span class="cert-date">17 Jun 2026</span>
+          </div>
+          <h3 class="cert-title">Introduction to Information Security</h3>
+          <p class="cert-issuer">Cyber Academy (Cyber Army Indonesia)</p>
+          <p class="cert-desc">
+            Menyelesaikan seluruh modul dan persyaratan kursus dasar keamanan informasi. ID: <code>PKMI01106261071</code>.
+          </p>
+          <div class="cert-actions">
+            <button
+              type="button"
+              class="btn btn-sm btn-outline-cyan open-doc-modal"
+              data-doc-title="Introduction to Information Security"
+              data-doc-sub="Cyber Academy • Completed 17 Juni 2026 • ID: PKMI01106261071"
+              data-doc-src="assets/certificates/Certificate-of-Completion-Introduction-to-Information-Security.pdf"
+              data-doc-type="pdf"
+            >Pratinjau</button>
+            <a href="assets/certificates/Certificate-of-Completion-Introduction-to-Information-Security.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+          </div>
+        </article>
+
+        <!-- Cert 4: Huawei Overview of AI -->
+        <article class="prism-card cert-card">
+          <div class="cert-top">
+            <span class="cert-badge">Artificial Intelligence</span>
+            <span class="cert-date">02 Nov 2026</span>
+          </div>
+          <h3 class="cert-title">Overview of AI</h3>
+          <p class="cert-issuer">Huawei ICT Academy</p>
+          <p class="cert-desc">
+            Menyelesaikan pembelajaran dan ujian kursus Overview of AI. Kode Sertifikat: <code>ICT20261102108917</code>.
+          </p>
+          <div class="cert-actions">
+            <button
+              type="button"
+              class="btn btn-sm btn-outline-cyan open-doc-modal"
+              data-doc-title="Overview of AI — Huawei ICT Academy"
+              data-doc-sub="Issued 02 November 2026 • Code: ICT20261102108917"
+              data-doc-src="assets/certificates/sertif%20huawei.jpeg"
+              data-doc-type="image"
+            >Pratinjau</button>
+            <a href="assets/certificates/sertif%20huawei.jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka Gambar</a>
+          </div>
+        </article>
+
+        <!-- Cert 5: AI Ready ASEAN -->
+        <article class="prism-card cert-card">
+          <div class="cert-top">
+            <span class="cert-badge">AI Literacy</span>
+            <span class="cert-date">13 Sep 2026</span>
+          </div>
+          <h3 class="cert-title">AI Ready ASEAN Course 1</h3>
+          <p class="cert-issuer">ASEAN Foundation (didukung Google.org)</p>
+          <p class="cert-desc">
+            Menyelesaikan <strong>15 modul pembelajaran AI</strong> kategori Youth (12 jam), mencakup etika AI, generative AI, hingga prompting dasar.
+          </p>
+          <div class="cert-actions">
+            <button
+              type="button"
+              class="btn btn-sm btn-outline-cyan open-doc-modal"
+              data-doc-title="AI Ready ASEAN Course 1"
+              data-doc-sub="ASEAN Foundation &amp; Google.org • 13 September 2026 • 15 Modul"
+              data-doc-src="assets/certificates/Hafiz%20Salman%20Alfarizi_2404527_Course%201%20ai%20ready%20asean.pdf"
+              data-doc-type="pdf"
+            >Pratinjau</button>
+            <a href="assets/certificates/Hafiz%20Salman%20Alfarizi_2404527_Course%201%20ai%20ready%20asean.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Buka PDF</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="kontak" class="section reveal">
+      <div class="prism-card contact-card">
+        <span class="facet-edge facet-edge-tr" aria-hidden="true"></span>
+
+        <div class="contact-top">
+          <div>
+            <div class="section-label">Terhubung</div>
+            <h2 class="section-title">Mari Berdiskusi &amp; Berkolaborasi</h2>
+            <p class="section-desc">
+              Terbuka untuk peluang <strong>magang</strong>, kolaborasi proyek, dan diskusi teknis di bidang
+              <strong>Networking</strong>, <strong>Telekomunikasi</strong>, serta <strong>IoT</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </span>
+            <div class="contact-info">
+              <span class="contact-label">Email</span>
+              <a href="mailto:hafizalfarizi305@gmail.com" class="contact-value">hafizalfarizi305@gmail.com</a>
+            </div>
+            <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="hafizalfarizi305@gmail.com" aria-label="Salin alamat email">Salin</button>
+          </div>
+
+          <a href="https://wa.me/6285723526918" target="_blank" rel="noopener noreferrer" class="contact-item contact-item-link">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </span>
+            <div class="contact-info">
+              <span class="contact-label">WhatsApp / Telepon</span>
+              <span class="contact-value">0857-2352-6918</span>
+            </div>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/hafiz-alfarizi-410487327" target="_blank" rel="noopener noreferrer" class="contact-item contact-item-link">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+            </span>
+            <div class="contact-info">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">hafiz-alfarizi-410487327</span>
+            </div>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Hafiz Salman Alfarizi • Sumedang, Jawa Barat, Indonesia</p>
+      <a href="#top" class="back-to-top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="projectModalKicker">PROJECT</span>
+          <h3 class="modal-title" id="projectModalTitle">Judul Proyek</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Tutup detail proyek">&times;</button>
+      </div>
+      <div class="modal-body" id="projectModalBody"></div>
+      <div class="modal-footer">
+        <a href="https://drive.google.com/drive/folders/1EA1t_VpfijLNJfgrOEhecA-o9aUkVZZ8?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-sm">Supporting Files Proyek ↗</a>
+        <a href="#" id="projectModalPdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Buka PDF Lengkap ↗</a>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal>Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DOCUMENT PREVIEW MODAL ==================== -->
+  <div class="modal-backdrop" id="docModal" role="dialog" aria-modal="true" aria-labelledby="docModalTitle" hidden>
+    <div class="modal-dialog modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="docModalSub">Pratinjau Dokumen</span>
+          <h3 class="modal-title" id="docModalTitle">Dokumen</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Tutup pratinjau dokumen">&times;</button>
+      </div>
+      <div class="modal-body doc-modal-body" id="docModalBody"></div>
+      <div class="modal-footer">
+        <a href="#" id="docModalOpen" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Buka di Tab Baru ↗</a>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal>Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
